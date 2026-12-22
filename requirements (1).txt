@@ -1,0 +1,7 @@
+gradio
+lightgbm
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
